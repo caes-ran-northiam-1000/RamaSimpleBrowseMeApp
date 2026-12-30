@@ -1,0 +1,9 @@
+node_modules
+dist
+src-tauri/target
+src-tauri/gen
+
+# Added during Git initialization
+/.DS_Store
+/.github/
+/node_modules/
